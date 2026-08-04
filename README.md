@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+Clean, one-paragraph intro.
+
+Tech stack - C, Python, Kotlin, React, Node.js
+
+Currently building.
