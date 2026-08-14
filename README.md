@@ -1,10 +1,3 @@
-Clean, one-paragraph intro.
-
-Tech stack - C, Python, Kotlin, React, Node.js
-
-Currently building.
-
-
 # Hi, I'm Ishan
 
 I am a Computing undergraduate at Imperial College London with a focus on full-stack development and systems architecture. I enjoy building software that solves practical problems, bridging the gap between low-level systems programming and modern web applications. 
